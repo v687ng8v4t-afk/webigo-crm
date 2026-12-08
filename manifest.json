@@ -1,0 +1,17 @@
+{
+  "name": "Webigo CRM",
+  "short_name": "Webigo",
+  "description": "Clienti, chiamate, agenda e rinnovi — sul telefono",
+  "id": "./",
+  "start_url": "./#/oggi",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f4f6",
+  "theme_color": "#dd5f27",
+  "lang": "it",
+  "icons": [
+    { "src": "icona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icona-180.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

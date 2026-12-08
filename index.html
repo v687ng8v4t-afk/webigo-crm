@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Webigo">
+<meta name="theme-color" content="#dd5f27">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icona-180.png">
+<link rel="icon" href="icona-192.png">
+<title>Webigo CRM</title>
+<link rel="stylesheet" href="stile.css">
+</head>
+<body>
+
+<aside id="lato">
+  <div class="marchio">
+    <div class="logo">W</div>
+    <div><b>Webigo</b><small>CRM</small></div>
+  </div>
+
+  <nav id="menu">
+    <a href="#/oggi"      data-r="oggi"><i>☎</i>Oggi</a>
+    <a href="#/dashboard" data-r="dashboard"><i>◧</i>Cruscotto</a>
+    <a href="#/agenda"    data-r="agenda"><i>◔</i>Agenda<em id="b-agenda"></em></a>
+    <a href="#/pipeline"  data-r="pipeline"><i>◫</i>Pipeline</a>
+    <a href="#/aziende"   data-r="aziende"><i>▤</i>Aziende</a>
+    <a href="#/comuni"    data-r="comuni"><i>◎</i>Comuni</a>
+    <span class="sep">Portafoglio</span>
+    <a href="#/clienti"   data-r="clienti"><i>◆</i>Clienti</a>
+    <a href="#/rinnovi"   data-r="rinnovi"><i>◷</i>Rinnovi<em id="b-rinnovi"></em></a>
+    <a href="#/preventivi" data-r="preventivi"><i>▦</i>Preventivi</a>
+    <span class="sep">Analisi</span>
+    <a href="#/rapporti"  data-r="rapporti"><i>◨</i>Rapporti</a>
+    <a href="#/impostazioni" data-r="impostazioni"><i>⚙</i>Impostazioni</a>
+  </nav>
+
+  <div class="lato-piede">
+    <div id="stato-db"></div>
+  </div>
+</aside>
+
+<div id="scrim" onclick="document.body.classList.remove('menu-aperto')"></div>
+
+<div id="guscio">
+  <header id="testa">
+    <button class="hamburger" onclick="document.body.classList.toggle('menu-aperto')" aria-label="Menu">☰</button>
+    <div class="cerca">
+      <span>⌕</span>
+      <input id="cerca-globale" type="search" placeholder="Cerca azienda, comune, telefono…   ⌘K" autocomplete="off">
+      <div id="cerca-risultati"></div>
+    </div>
+    <button class="btn primario" id="btn-nuovo">+ Nuova azienda</button>
+  </header>
+
+  <main id="vista"></main>
+</div>
+
+<div id="drawer-sfondo" onclick="window.__chiudiDrawer&&window.__chiudiDrawer()"></div>
+<section id="drawer"><div id="drawer-int"></div></section>
+<div id="toast"></div>
+
+<nav id="tabbar">
+  <a href="#/oggi" data-r="oggi"><i>☎</i><span>Oggi</span></a>
+  <a href="#/agenda" data-r="agenda"><i>◔</i><span>Agenda</span></a>
+  <a href="#/aziende" data-r="aziende"><i>▤</i><span>Aziende</span></a>
+  <a href="#/clienti" data-r="clienti"><i>◆</i><span>Clienti</span></a>
+  <a href="#/rinnovi" data-r="rinnovi"><i>◷</i><span>Rinnovi</span></a>
+</nav>
+
+<script src="vendor/sql-wasm.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
